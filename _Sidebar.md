@@ -21,8 +21,6 @@
 **Tutorials** 
 * [[Example Applications]]
 * [[Program New Behaviors]]
-* [[Add New Hardware]]
-* [[Setup Communications]]
 
 **International competitions**
 * [[3rd place at MBZIRC 2020]]
