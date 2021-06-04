@@ -15,7 +15,7 @@
 **Components**
 * [[Catalog of behavior tasks]]
 * [[Behavior Methods]]
-* [[Behavior Manager]]
+* [[Behavior Coordinator]]
 * [[Common ROS Topics]]
 
 **Tutorials** 
