@@ -1,4 +1,4 @@
-Here you can find a list of example applications that show how to use Aerostack for different aerial platforms and missions. To install a particular applications, please follow the instructions described in the following page using the name of the desired project:
+Here you can find a list of example applications that show how to use Aerostack for different aerial platforms and missions. To install a particular application, please follow the instructions described in the following page using the name of the desired application:
 
 - [[Install Aerostack]]
 
@@ -6,9 +6,9 @@ To create or modify an application, please follow the instructions described in 
 
 - [[Edit modules of an Aerostack application]]
 
-# Projects using Ryze DJI Tello
+# Applications using Ryze DJI Tello
 
-There are two Aerostack projects using the aerial platform Ryze DJI Tello. This inexpensive platform is useful, for example, for basic indoor missions and education purposes.
+There are two Aerostack applications using the aerial platform Ryze DJI Tello. This inexpensive platform is useful, for example, for basic indoor missions and education purposes.
 
 | Project name    | Link |
 | :-----------| :---------| 
@@ -17,9 +17,9 @@ There are two Aerostack projects using the aerial platform Ryze DJI Tello. This 
 
 [[Files/Tello.png]]
 
-# Projects using Gazebo simulator
+# Applications using Gazebo simulator
 
-Here you can find several Aerostack projects using Gazebo simulator and the simulated aerial platform Hummingbird. On the one hand, there are basic projects that illustrate how to use Aerostack with Gazebo (e.g., a basic mission written in Python). On the other hand, there are other more complex missions using for example behavior trees, lidar sensor, or multiple drones.
+Here you can find several Aerostack applications using Gazebo simulator and the simulated aerial platform Hummingbird. On the one hand, there are basic applications that illustrate how to use Aerostack with Gazebo (e.g., a basic mission written in Python). On the other hand, there are other more complex missions using for example behavior trees, lidar sensor, or multiple drones.
 
 [[Files/HummingbirdGazebo.png]]
 
@@ -36,7 +36,7 @@ Here you can find several Aerostack projects using Gazebo simulator and the simu
 
 
 
-# Projects using Quadrotor Simulator
+# Applications using Quadrotor Simulator
 
 "Quadrotor simulator" is a basic program of the Aerostack project that simulates the dynamics of a quadrotor. Its motion is visualized with the help of RViz. This option is adequate to create simple missions that use motion controllers. 
 
