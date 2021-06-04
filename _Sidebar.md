@@ -19,7 +19,7 @@
 * [[Common ROS Topics]]
 
 **Tutorials** 
-* [[Example Projects]]
+* [[Example Applications]]
 * [[Program New Behaviors]]
 * [[Add New Hardware]]
 * [[Setup Communications]]
