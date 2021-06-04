@@ -10,7 +10,7 @@ Each behavior tree is represented with a hierarchy of executable nodes. Nodes ca
 
 Leaf nodes are used to execute simple actions. The types of leaf nodes are the following:
 
-- Task. A task node specifies a particular task that Aerostack can execute with a robot behavior, such as TAKE_OFF, LAND or FOLLOW_PATH. To know the available list of behavior tasks, consult the following link: [[catalog of behaviors]]. If the type is goal-based, this node succeeds when the goal is accomplished. If the type is recurrent, this node succeeds if the task is correctly started (or if it is correctly stopped).
+- Task. A task node specifies a particular task that Aerostack can execute with a robot behavior, such as TAKE_OFF, LAND or FOLLOW_PATH. To know the available list of behavior tasks, consult the following link: [[catalog of behavior tasks]]. If the type is goal-based, this node succeeds when the goal is accomplished. If the type is recurrent, this node succeeds if the task is correctly started (or if it is correctly stopped).
 - Add belief. This node adds a belief expression to the [[memory of beliefs]]. It succeeds if the belief is correctly added, otherwise fails.
 - Remove belief. This node removes a belief expression from the [[memory of beliefs]]. It succeeds if the belief is correctly removed, otherwise fails.
 - Query. A query node corresponds to a question that is verified in the [[memory of beliefs]]. The question is formulated with a belief expression with a set of predicates that, optionally, can include variables. This node succeeds if the belief expression is true, otherwise it fails. Queries are useful to help control the mission workflow. 
