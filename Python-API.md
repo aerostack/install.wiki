@@ -15,7 +15,7 @@ def mission():
 
 The function `mission()` is a special function that is executed when the mission is started. As you can see, for this example it is necessary to import the `mission_execution_control` package in order to use the `executeTask()` function. This function executes any task and waits for it to complete. It returns a string with the termination status. The available tasks performed by behaviors can be found here:
 
-- [[Catalog of behaviors]]
+- [[Catalog of behavior tasks]]
 
 ### Recurrent tasks
 
