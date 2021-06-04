@@ -13,7 +13,7 @@
 * [[Keyboard Teleoperation]]
 
 **Components**
-* [[Catalog of Behaviors]]
+* [[Catalog of behavior tasks]]
 * [[Behavior Methods]]
 * [[Behavior Manager]]
 * [[Common ROS Topics]]
