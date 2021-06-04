@@ -1,18 +1,10 @@
-A mission plan can be specified in Aerostack using behavior tree. A behavior tree is a visual modelling language that uses a graphical notation to represent the behavior of a system. Aerostack provides two different tools related to behavior trees: (1) a behavior tree editor and (2) a behavior tree interpreter.
+A mission plan can be specified in Aerostack using behavior tree. A behavior tree is a modelling language that uses a graphical notation to represent the behavior of a system. Aerostack provides a tool related to behavior trees called **behavior tree interpreter**.
 
-[[Files/BehaviorTreeEditor.png]]
+# Behavior tree representation 
 
-# Behavior tree editor
+The user can specify a mission plan using a text file using YAML syntax using the following representation.
 
-The user can specify a mission plan using the behavior tree editor. Aerostack presents graphically the behavior tree using a hierarchy browser. The operator can use this editor to create or import and change a mission plan represented as a behavior tree.
-
-To launch the behavior tree editor (for example, for the robot namespace `drone7` and the mission configuration folder $AEROSTACK_STACK/projects/my_project/configs/mission), the command is:
-
-        $ roslaunch behavior_tree_editor behavior_tree_editor.launch --wait robot_namespace:=drone7 drone_id:=7  mission_config_path:=$AEROSTACK_STACK/projects/my_project/configs/mission catalog_path:=$AEROSTACK_STACK/config/mission/behavior_catalog.yaml
-
-The editor uses standard edition mechanisms to allow users create a behavior tree by adding, modifying or deleting nodes of the tree. The editor provides guidance and assistance to users presenting valid options on menu bars and checking the presence of user errors in texts describing parameter values or belief expressions. The created behavior tree is stored in yaml file (with the name behavior_tree_mission_file.yaml).
-
-### Types of tree nodes
+## Types of tree nodes
 
 Each behavior tree is represented with a hierarchy of executable nodes. Nodes can succeed or fail during the execution of the mission plan. When the operator creates a behavior tree, the operator gives a name to each node and associates a particular type.
 
@@ -32,25 +24,6 @@ Intermediate nodes of the tree establish the control regime (e.g., a sequence, a
 - Repeat until fail. This node repeats the sequential execution of child nodes until a child node fails. This node always succeeds. 
 - Inverter. This node returns failure if the child node succeeds. Otherwise it succeeds.
 - Succeeder. This node executes its child node and, no matter what is the result of the execution, it always succeeds.
-
-The editor window has a set of buttons at the bottom with the following functionality:
-
-- New: Creates the root node of a new behavior tree with a name given by the user.
-- Import: Imports a behavior tree defined in a yaml file selected by the user.
-- Export: Stores the behavior tree in a yaml file selected by the user. 
-- Save: Saves the behavior tree in the file "behavior_tree_mission_file.yaml" (in the configuration folder).
-- Cancel: Finishes the edition.
-- Accept: Saves the behavior tree in the file "behavior_tree_mission_file.yaml" (in the configuration folder) and the edition is finished.
-
-When the operator clicks the right mouse button on any of the nodes, a context menu is displayed showing a list of possible actions:
-
-- Copy tree: Copy a behavior tree
-- Cut tree: Cuts a behavior tree
-- Add sibling: Add a new sibling node.
-- Delete this node: Delete a node from the tree.
-- Modify this node: Edit the characteristics of the node.
-
-[[Files/BehaviorTreeNodeOptions.png]]
 
 ## Belief expressions and variables
 
