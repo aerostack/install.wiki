@@ -8,7 +8,7 @@ In order to execute this project, follow the steps below.
 
 - Wait until the following window is presented:
 
-https://i.ibb.co/XV1hYDy/Captura-de-pantalla-de-2021-06-07-11-16-42.png
+![Gazebo simulator interface with drone ](https://i.ibb.co/XV1hYDy/Captura-de-pantalla-de-2021-06-07-11-16-42.png)
 
 - Open a new terminal and change directory to the project
 
