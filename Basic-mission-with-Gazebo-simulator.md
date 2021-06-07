@@ -8,7 +8,7 @@ In order to execute this project, follow the steps below.
 
 - Wait until the following window is presented:
 
-[[Files/GazeboFirstScreen.png]]
+
 
 - Open a new terminal and change directory to the project
 
