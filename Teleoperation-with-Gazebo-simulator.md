@@ -10,7 +10,7 @@ In this project, the user can use the keyboard to teleoperate a drone using the 
 
 - Wait until the following window is presented:
 
-[[Files/GazeboFirstScreen.png]]
+![Gazebo simulator interface with drone ](https://i.ibb.co/XV1hYDy/Captura-de-pantalla-de-2021-06-07-11-16-42.png)
 
 - Open a new terminal and change directory to the project:
 
