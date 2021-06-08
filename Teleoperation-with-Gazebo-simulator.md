@@ -2,7 +2,7 @@ In this project, the user can use the keyboard to teleoperate a drone using the 
 
 - Change directory to this project:
 
-        $ cd $AEROSTACK_STACK/projects/teleoperation_gazebo
+        $ cd /teleoperation_gazebo
 
 - Execute the script that launches Gazebo:
 
