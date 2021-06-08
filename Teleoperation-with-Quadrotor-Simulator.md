@@ -6,7 +6,7 @@ In order to teleoperate a drone with the quadrotor simulator perform the followi
 
 - Change directory to this project:
 
-        $ cd $AEROSTACK_STACK/projects/teleoperation_quadrotor_simulator
+        $ cd /teleoperation_quadrotor_simulator
 
 - Execute the script that launches the Aerostack components for this project:
 
