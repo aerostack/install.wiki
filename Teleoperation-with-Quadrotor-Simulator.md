@@ -14,11 +14,11 @@ In order to teleoperate a drone with the quadrotor simulator perform the followi
 
 - Wait until the following window is presented:
 
-[[Files/RvizMainView.png]]
+![Rviz interface view](https://i.ibb.co/P1CyfpK/Captura-de-pantalla-de-2021-06-08-13-14-38.png)
 
 - Teleoperate the drone with the keyboard teleoperation interface using the appropriate keys. The interface is shown below.
 
-[[Files/KeyboardTeleoperationPIDInitial.png]]
+![Alphanumeric interface view](https://i.ibb.co/yXWbMSz/Captura-de-pantalla-de-2021-06-08-13-00-52.png)
 
 This video shows the execution of teleoperation:
 
