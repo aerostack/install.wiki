@@ -22,7 +22,7 @@ In this project, the user can use the keyboard to teleoperate a drone using the 
 
 - Click on the window corresponding to the keyboard teleoperation interface and teleoperate the drone using the appropriate keys.
 
-[[Files/KeyboardTeleoperationPIDInitial.png]]
+![Alphanumeric interface view](https://i.ibb.co/yXWbMSz/Captura-de-pantalla-de-2021-06-08-13-00-52.png)
 
 - To stop the processes execute the following script:
 
