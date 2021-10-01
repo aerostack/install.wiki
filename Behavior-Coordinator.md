@@ -1,4 +1,6 @@
-Aerostack uses a behavior coordinator to control the execution of multiple robot behaviors that operate concurrently, avoiding consistency conflicts. 
+Aerostack uses a behavior coordinator to control the execution of multiple robot behaviors that operate concurrently, avoiding consistency conflicts. This mechanism is supported by a software tool using an algorithm for constraint-based configuration (CBC) that can be found here:
+
+- [Behavior Coordinator CBC](https://github.com/cvar-upm/coordinator_cbc)
 
 The behavior coordinator uses a behavior catalog (file `behavior_catalog.yaml`) that includes information about each behavior (for example, the possible parameters of each behavior and incompatibility with other behaviors). The behavior catalog is usually stored in the folder of an application `config/mission` but it can be modified for a particular application and placed in other folder.
 
@@ -36,17 +38,3 @@ exclusivity_constraints:
   - ROTATE
 
 ```
-
-## Behavior execution viewer
-
-The operation of the behavior manager can be observed with the behavior execution viewer. The viewer shows at the top the list of active behaviors. At the bottom, the viewer shows the sequence of activations and deactivations. The columns have the following meaning:
-
-- Column P: Priority 
-- Column T: Activation (+) or deactivation (-)
-- Column S: Success (Y) or failure (N)
-
-To launch the behavior execution viewer (for example, for the robot namespace drone7), the command is:
-
-     $ roslaunch behavior_execution_viewer behavior_execution_viewer.launch --wait robot_namespace:=drone7 drone_id:=7 catalog_path:=AEROSTACK_STACK/config/mission/behavior_catalog.yaml
-
-[[Files/BehaviorExecutionViewer.png]]
