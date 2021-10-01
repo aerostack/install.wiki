@@ -21,9 +21,9 @@ Some examples of Aerostack applications can be found in the following link:
 
         $ git clone https://github.com/aerostack/install
 
-- Download the code corresponding to an Aerostack application. This code should include a file with the extension `.repos` that contains the list of repositories used by the application using the format used by [vcstool](https://github.com/dirk-thomas/vcstool). For example, if this code is in the repository https://github.com/aerostack/basic_mission_gazebo, write the following command:
+- Download the code corresponding to an Aerostack application. This code should include a file with the extension `.repos` that contains the list of repositories used by the application using the format used by [vcstool](https://github.com/dirk-thomas/vcstool). For example, if this code is in the repository https://github.com/aerostack/basic_mission_pixhawk_gazebo, write the following command:
 
-        $ git clone https://github.com/aerostack/basic_mission_gazebo
+        $ git clone https://github.com/aerostack/basic_mission_pixhawk_gazebo
 
 - Change directory:
 
@@ -31,11 +31,11 @@ Some examples of Aerostack applications can be found in the following link:
 
 - Execute installation command. The first argument of this command is the name of the file with the extension `.repos` (with the absolute path):
 
-        $ ./install_from_source.sh $HOME/Desktop/basic_mission_gazebo/application.repos
+        $ ./install_from_source.sh $HOME/Desktop/basic_mission_pixhawk_gazebo/application.repos
 
 This command installs the Aerostack workspace in a default directory (the default directory is $HOME). If you want to install the code in a different directory, you can write the installation command including the name of the directory (with the absolute path) as a second argument. For example, the following command installs the Aerostack workspace in the directory `/opt`:
 
-        $ ./install_from_source.sh $HOME/Desktop/basic_mission_gazebo/application.repos /opt
+        $ ./install_from_source.sh $HOME/Desktop/basic_mission_pixhawk_gazebo/application.repos /opt
 
 
 # Installation method (full version)
