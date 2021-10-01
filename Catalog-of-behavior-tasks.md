@@ -89,7 +89,9 @@ It is important to note that there are two types of behaviors:
 | angle |number (degrees)|angle: 90|
 | relative_angle |number (degrees)|relative_angle: 90|
 
-## `FOLLOW_PATH` (version 1)
+## `FOLLOW_PATH`
+
+**FOLLOW PATH** (Version 1)
 
 **Description:** The robot tries to follow a path that is defined as a sequence of points. The robot assumes that there are not moving or unknown obstacles. When the parameter yaw has the value path_facing, the drone changes its yaw angle in order to face the next point (this is the value by default). If the parameter yaw is constant, the same yaw angle is maintained during the trajectory.
 
@@ -100,7 +102,7 @@ It is important to note that there are two types of behaviors:
 | path: |sequence of 3D points (x,y,z) in meters| path: [ [1.1,1.1,0.7], [2.2,2.2,0.7], [3.3,3.3,2.5] ]|
 | yaw: |allowed values {constant, path_facing} | yaw: constant|
 
-## `FOLLOW_PATH` (version 2)
+**FOLLOW_PATH** (version 2)
 
 **Description:** The robot tries to follow a path that is received by ROS topics. The robot assumes that there are not moving or unknown obstacles. This version does not have any parameters.
 
