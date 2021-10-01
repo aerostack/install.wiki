@@ -2,7 +2,7 @@
 
 This installation method downloads the source code of Aerostack and builds the modules in your computer. This installation method is especially appropriate for software developers who want to make changes of Aerostack components.
 
-- Requirements: Linux Ubuntu 18.04 with ROS Melodic or Linux Ubuntu 16.04 with ROS Kinetic.
+- Requirements: Linux Ubuntu 20.04 with ROS Noetic.
 
 # Installation method (specific application)
 
