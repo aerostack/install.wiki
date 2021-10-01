@@ -1,6 +1,6 @@
 | Distribution   |   Release date  |  Main features |  Requirements |  
 | :-----------| :---------| :--------|:------|
-| Version 5.0 Libeccio Distribution| July 2021 |New robot behaviors. Installation based on vcstools. New example applications. Improved user interfaces. Flexible organization of repositories. |Ubuntu 20.04, ROS Noetic|
+| Version 5.0 Libeccio Distribution| October 2021 |New robot behaviors. Installation based on vcstools. New example applications. Improved user interfaces. Flexible organization of repositories. |Ubuntu 20.04, ROS Noetic|
 | Version 4.0 Auster Distribution| July 2020 |New robot behaviors (e.g., improved motion controllers, new EKF localization). New example projects (e.g., airplane inspection, Tello drone). Agile installation using Docker and apt-get. Flexible execution control system with meta-control. Improved behavior tree interpreter.|Ubuntu 18.04, ROS Melodic|
 | Version 3.0 Sirocco Distribution| July 2019 |BSD license. New behaviors (e.g., navigation based on lidar and occupancy grids). Efficient execution control system. Modular graphical user interface. Installation of Aerostack using projects.| Ubuntu 18.04, ROS Melodic|
 | Version 2.1 Levant Distribution| February 2018 | Improvements and extensions of graphical user interface (e.g., new control panel, first person view) and new behaviors | Ubuntu 16.04, ROS Kinetic|
