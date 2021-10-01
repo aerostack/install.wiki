@@ -10,7 +10,7 @@ This installation method is appropriate when a subset of Aerostack components ar
 
 Some examples of Aerostack applications can be found in the following link:
 
-- [[Example projects]]
+- [[Example applications]]
 
 
 - Change directory where the application is going to be downloaded (for example, the directory `$HOME/Desktop`): 
