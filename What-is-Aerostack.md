@@ -116,6 +116,7 @@ Research assistants (past):
 
 Software developers:
 
+- Elisa Martínez [2021], David Eugenio [2021] 
 - Óscar Cabrera [2020-2021], Ángel Higuera[2020-2021], John Bradley [2020], 
 - Javier Cabrera [2019-2020], Adrián Cabrera [2019-2020], Marcos Tirado [2019], Laura Colomer [2019] 
 - Daniel del Olmo [2018-2019], José Martín-Antequera [2018-2019], Guillermo Echegoyen [2018], Raúl Cruz [2018-2019]
