@@ -37,9 +37,25 @@ It is important to note that there are two types of behaviors:
 
 **Type:** Goal-based.
 
+| Parameters   |   Format  |  Example |  
+| :-----------| :---------| :--------|
+| altitude | number(m) | altitude: 4.5 |
+| speed | number(m/s) | speed: 0.5 |
+
+
+NOTE: The previous parameters are available when the DF controller is used.
+
 ## `LAND`
 
 **Description:** The robot lands vertically in the current position. 
+
+**Type:** Goal-based.
+
+| Parameters   |   Format  |  Example |  
+| :-----------| :---------| :--------|
+| speed | number(m/s) | speed: 0.5 |
+
+NOTE: The previous parameter is available when the DF controller is used.
 
 ## `WAIT`
 
@@ -47,7 +63,7 @@ It is important to note that there are two types of behaviors:
 
 **Type:** Goal-based.
 
-| Arguments    |   Format  |  Example |  
+| Parameters    |   Format  |  Example |  
 | :-----------| :---------| :--------|
 | duration| number(seconds) | duration: 30 |	
 
@@ -63,7 +79,7 @@ It is important to note that there are two types of behaviors:
 
 **Type:** Goal-based.
 
-| Arguments    |   Format  |  Example |  
+| Parameters    |   Format  |  Example |  
 | :-----------| :---------| :--------|
 | distance | number (meters)| distance: 1.5|
 
@@ -73,18 +89,18 @@ It is important to note that there are two types of behaviors:
 
 **Type:** Recurrent.
 
-| Arguments    |   Format  |  Example |  
+| Parameters    |   Format  |  Example |  
 | :-----------| :---------| :--------|
 | direction |{FORWARD, BACKWARD, LEFT, RIGHT}|direction: FORWARD |			
 | speed |number (m/sec)|speed: 0.8|
 
 ## `ROTATE`
 
-**Description:** The robot rotates left or right a certain number of degrees (angle) on the vertical axis (yaw). The number of degrees can be expressed as an absolute value (argument “angle”) or relative to the robot (argument “relative_angle”).
+**Description:** The robot rotates left or right a certain number of degrees (angle) on the vertical axis (yaw). The number of degrees can be expressed as an absolute value (parameter “angle”) or relative to the robot (parameter “relative_angle”).
 
 **Type:** Goal-based.
 
-| Arguments    |   Format  |  Example |  
+| Parameters    |   Format  |  Example |  
 | :-----------| :---------| :--------|			
 | angle |number (degrees)|angle: 90|
 | relative_angle |number (degrees)|relative_angle: 90|
@@ -129,7 +145,7 @@ It is important to note that there are two types of behaviors:
 
 **Type:** Goal-based.
 
-| Arguments    |   Format  |  Example |  
+| Parameters    |   Format  |  Example |  
 | :-----------| :---------| :--------|
 | destination | Tuple of 3 numbers x, y, z (meters)| destination: [3.3,3.3,3.3]|
 
@@ -145,7 +161,7 @@ It is important to note that there are two types of behaviors:
 
 **Type:** Goal-based.
 
-| Arguments    |   Format  |  Example |  
+| Parameters    |   Format  |  Example |  
 | :-----------| :---------| :--------|
 | map_name | string | map_name: "$AEROSTACK_PROJECT/maps/my_map"|
 
@@ -173,7 +189,7 @@ It is important to note that there are two types of behaviors:
 
 **Type:** Goal-based.
 
-| Name    |   Format  |  Example |  
+| Parameters    |   Format  |  Example |  
 | :-----------| :---------| :--------|
 | message |String with the message to show|message: "Sensors detect a low level of light intensity in the environment where the aerial robot is flying."|	
 
@@ -185,7 +201,7 @@ It is important to note that there are two types of behaviors:
 
 **Type:** Goal-based.
 
-| Name    |   Format  |  Example |  
+| Parameters    |   Format  |  Example |  
 | :-----------| :---------| :--------|
 | question |String with the question for the operator | question: "What is the level of light intensity in the environment where the aerial robot is flying?"|
 | predicate |String with the name of the predicate to be saved in the belief memory| predicate: "intensity"|
@@ -204,7 +220,7 @@ It is important to note that there are two types of behaviors:
 
 **Type:** Goal-based.
 
-| Arguments    |   Format  |  Example | 
+| Parameters    |   Format  |  Example | 
 | :-----------| :---------| :--------|
 |receiver |String with the name of the receiver| receiver: "drone120"|
 | message | String with the text of the message | message: "found_item_01"|
