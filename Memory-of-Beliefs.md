@@ -13,7 +13,7 @@ Aerostack stores the set of beliefs and tries to keep their consistency with the
 | position(x, y) |The position of x is y (in 3D coordinates)| position(1,(4.9, 5.1, 0))| 
 | battery_level(x, y) |The battery charge of x is y| battery_level(1, HIGH) |
 
-The examples presented in the next table are for illustration purposes (i.e., not all of them they are not implemented in the current version of Aerostack):
+The examples presented in the next table are for illustration purposes (i.e., not all of them are implemented in the current version of Aerostack):
 
 | Predicate    |  Description |   
 | :-----------| :---------| 	
