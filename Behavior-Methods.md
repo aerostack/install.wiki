@@ -14,7 +14,7 @@ You can consult the following link to know how to add your own behaviors:
 | LAND|LAND_WITH_DF| | |
 | WAIT|WAIT| | |
 | SELF_LOCALIZE|SELF_LOCALIZE_WITH_GROUND_TRUTH|| |
-| SELF_LOCALIZE|SELF_LOCALIZE_WITH_EKF_SENSOR_FUSION|[Lynen et al. 2013] [ETHZ MSF](https://github.com/ethz-asl/ethzasl_msf)| |
+| SELF_LOCALIZE|SELF_LOCALIZE_WITH_EKF_SENSOR_FUSION| |[Lynen et al. 2013] [ETHZ MSF](https://github.com/ethz-asl/ethzasl_msf)|
 | ESTIMATE_POSITION|ESTIMATE_POSITION_WITH_SENSOR|| |
 | ESTIMATE_POSITION|ESTIMATE_POSITION_WITH_LINEAR_SPEED|| |
 | HOVER| KEEP_HOVERING_WITH_PID_CONTROL| |
@@ -27,12 +27,12 @@ You can consult the following link to know how to add your own behaviors:
 | FOLLOW_PATH (version 1)|FOLLOW_PATH|| |
 | FOLLOW_PATH (version 2)|FOLLOW_PATH_WITH_DF|| |
 | SEND_PATH|SEND_PATH|| |
-| PID_MOTION_CONTROL|QUADROTOR_PID_MOTION_CONTROL|[Pestana et al., 2014]| |
+| PID_MOTION_CONTROL|QUADROTOR_PID_MOTION_CONTROL||[Pestana et al., 2014]|
 | DF_MOTION_CONTROL|QUADROTOR_DF_MOTION_CONTROL|| |
 | THRUST_CONTROL|QUADROTOR_PID_THRUST_CONTROL|| |
-| GENERATE_PATH|GENERATE_PATH_WITH_OCCUPANCY_GRID|[Marder-Eppstein et al. 2010] [Navigation stack](https://github.com/ros-planning/navigation)| |
+| GENERATE_PATH|GENERATE_PATH_WITH_OCCUPANCY_GRID||[Marder-Eppstein et al. 2010] [Navigation stack](https://github.com/ros-planning/navigation)|
 | CLEAR_OCCUPANCY_GRID|CLEAR_OCCUPANCY_GRID|| |
-| SAVE_OCCUPANCY_GRID|SAVE_OCCUPANCY_GRID|[Kohlbrecher et al. 2011] [Hector SLAM](https://github.com/tu-darmstadt-ros-pkg/hector_slam)| |
+| SAVE_OCCUPANCY_GRID|SAVE_OCCUPANCY_GRID||[Kohlbrecher et al. 2011] [Hector SLAM](https://github.com/tu-darmstadt-ros-pkg/hector_slam)|
 | PAY_ATTENTION_TO_QR_CODES|PAY_ATTENTION_TO_QR_CODES|| |
 | PAY_ATTENTION_TO_ROBOT_MESSAGES|PAY_ATTENTION_TO_ROBOT_MESSAGES|| |
 | INFORM_ROBOTS|INFORM_ROBOTS|| |
