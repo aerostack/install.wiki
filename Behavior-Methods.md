@@ -6,9 +6,9 @@ You can consult the following link to know how to add your own behaviors:
 
 ## Behavior methods
 
-| Behavior task   |   Behavior method |   Reference |
+| Behavior task   |   Behavior method | Requires task | Reference |
 | :-----------| :---------| :--------|
-| TAKE_OFF|TAKE_OFF_WITH_PID| |
+| TAKE_OFF|TAKE_OFF_WITH_PID| PID_MOTION_CONTROL | |
 | TAKE_OFF|TAKE_OFF_WITH_DF| |
 | LAND|LAND_WITH_PID| |
 | LAND|LAND_WITH_DF| |
