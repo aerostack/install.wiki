@@ -70,7 +70,7 @@ These values correspond to characteristics of the environment and its elements a
 
 | ROS message |  Description   |
 | :----------- |  :-------------------- |
-| aerostack_msgs/DynamicObstacle.msg | Pair of messages geometry_msgs/PointStamped.msgs and shape_msgs/SolidPrimitive.msgs |
+| [aerostack_msgs/DynamicObstacle.msg](https://github.com/aerostack/aerostack_msgs/blob/v5-libeccio/msg/DynamicObstacle.msg) | Pair of messages geometry_msgs/PointStamped.msgs and shape_msgs/SolidPrimitive.msgs |
 
 | Topic name      |  ROS message     | Description   |
 | :----------- | :------------- | :-------------------- |
