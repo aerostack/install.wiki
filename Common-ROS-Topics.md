@@ -61,7 +61,7 @@ These values correspond to the robot localization in the environment together wi
 |self_localization/position|[geometry_msgs/PointStamped](http://docs.ros.org/melodic/api/geometry_msgs/html/msg/PointStamped.html)| Estimated position (x,y,z). This information usually corresponds to position that is not refined using data from IMU |
 |self_localization/pose|[geometry_msgs/PoseStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PoseStamped.html)| Estimated pose |
 |self_localization/speed |[geometry_msgs/TwistStamped](http://docs.ros.org/api/geometry_msgs/html/msg/TwistStamped.html) | Estimated speed |
-|self_localization/flight_state |[aerostack_msgs/flightState](https://bitbucket.org/visionaerialrobotics/aerostack_msgs/src/7c07e4317e20a1142226d513336a06a2ff585629/msg/FlightState.msg)| Flight state (landed, hovering, ...) |
+| self_localization/flight_state | [aerostack_msgs/FlightState](https://github.com/aerostack/aerostack_msgs/blob/v5-libeccio/msg/FlightState.msg) | Flight state (landed, hovering, ...) |
 
 ## Environment Understanding
 
@@ -76,9 +76,9 @@ These values correspond to characteristics of the environment and its elements a
 | :----------- | :------------- | :-------------------- |
 |environment/costmap|[nav_msgs/OccupancyGrid](http://docs.ros.org/melodic/api/nav_msgs/html/msg/OccupancyGrid.html)| Environment map represented as an occupancy grid (as used by Navigation Stack). This is not implemented yet.|
 |environment/path_blocked_by_obstacle|[std_msgs/Bool](http://docs.ros.org/api/std_msgs/html/msg/Bool.html)|This message notifies that the current path cannot be followed because an obstacle has been detected along the path.|
-|environment/social_communication_channel|[aerostack_msgs/SocialCommunicationStatement.msg](https://bitbucket.org/visionaerialrobotics/aerostack_msgs/src/17f8faae6e94bbc12597de44ee97cd274ddebc12/msg/SocialCommunicationStatement.msg)| Communication channel with all messages sent between different robots.|
-|environment/shared_robot_positions_channel|[aerostack_msgs/SharedRobotPosition.msg](https://bitbucket.org/visionaerialrobotics/aerostack_msgs/src/7c07e4317e20a1142226d513336a06a2ff585629/msg/SharedRobotPosition.msg)| Communication channel with positions (x,y,z) shared by multiple robots.|
-|environment/message_from_robot|[aerostack_msgs/SocialCommunicationStatement.msg](https://bitbucket.org/visionaerialrobotics/aerostack_msgs/src/17f8faae6e94bbc12597de44ee97cd274ddebc12/msg/SocialCommunicationStatement.msg)| Message sent from another robot to the own robot.|
+| environment/social_communication_channel | [aerostack_msgs/SocialCommunicationStatement.msg](https://github.com/aerostack/aerostack_msgs/blob/v5-libeccio/msg/SocialCommunicationStatement.msg) | Communication channel with all messages sent between different robots. |
+| environment/shared_robot_positions_channel | [aerostack_msgs/SharedRobotPosition.msg](https://github.com/aerostack/aerostack_msgs/blob/v5-libeccio/msg/SharedRobotPosition.msg) | Communication channel with positions (x,y,z) shared by multiple robots. |
+| environment/message_from_robot | [aerostack_msgs/SocialCommunicationStatement.msg](https://github.com/aerostack/aerostack_msgs/blob/v5-libeccio/msg/SocialCommunicationStatement.msg) | Message sent from another robot to the own robot. |
 | environment/dynamic_obstacles | [aerostack_msgs/DynamicObstacles.msg](https://github.com/aerostack/aerostack_msgs/blob/v5-libeccio/msg/DynamicObstacles.msg) | Dynamic obstacles in the environment. |
 
 ## Motion References
@@ -99,7 +99,7 @@ These messages are motion values to be considered as goals by quadrotor controll
 |motion_reference/path|[nav_msgs/Path.msg](http://docs.ros.org/api/nav_msgs/html/msg/Path.html)|Reference path to be tracked by the quadrotor. The path is defined as a list of points. Each point is defined with a pose <x, y, z, yaw> (the values for <pitch, roll> are discarded)|
 | motion_reference/trajectory | [trajectory_msgs/JointTrajectoryPoint](https://docs.ros.org/en/api/trajectory_msgs/html/msg/JointTrajectoryPoint.html) | Desired trajectory reference with points, velocities and accelerations. |
 |motion_reference/remaining_path|[nav_msgs/Path.msg](http://docs.ros.org/api/nav_msgs/html/msg/Path.html)| Remaining points of the path being followed by the multirotor. This list of points is updated each time a point is reached. When the remaining path is updated with an empty list of points, the reference path has been completed by the multirotor. Each point is defined  with a pose <x, y, z, yaw> (the values for <pitch, roll> are discarded)|
-|motion_reference/assumed_control_mode|[aerostack_msgs/MotionControlMode.msg](https://bitbucket.org/visionaerialrobotics/aerostack_msgs/src/master/msg/MotionControlMode.msg)|Current control mode of the flight motion controller|
+| motion_reference/assumed_control_mode | [aerostack_msgs/MotionControlMode.msg](https://github.com/aerostack/aerostack_msgs/blob/v5-libeccio/msg/MotionControlMode.msg) | Current control mode of the flight motion controller. |
 |motion_reference/assumed_pose|[geometry_msgs/PoseStamped.msg](http://docs.ros.org/api/geometry_msgs/html/msg/PoseStamped.html)|Pose reference assumed by the controller. For example, the controller can generate a variable pose to follow a particular trajectory.|
 |motion_reference/assumed_speed|[geometry_msgs/TwistStamped.msg](http://docs.ros.org/api/geometry_msgs/html/msg/TwistStamped.html)|Speed reference assumed by the controller. For example, the controller can generate a variable speed to follow a particular trajectory.|
 
