@@ -9,7 +9,7 @@ You can consult the following link to know how to add your own behaviors:
 | Behavior task   |   Behavior method | Requires task | Reference |
 | :-----------| :---------| :--------| :--------|
 | TAKE_OFF|TAKE_OFF_WITH_PID| PID_MOTION_CONTROL | |
-| TAKE_OFF|TAKE_OFF_WITH_DF| | |
+| TAKE_OFF|TAKE_OFF_WITH_DF| QUADROTOR_DF_MOTION_CONTROL | |
 | LAND|LAND_WITH_PID| | |
 | LAND|LAND_WITH_DF| | |
 | WAIT|WAIT| | |
@@ -28,7 +28,7 @@ You can consult the following link to know how to add your own behaviors:
 | FOLLOW_PATH (version 2)|FOLLOW_PATH_WITH_DF|| |
 | SEND_PATH|SEND_PATH|| |
 | PID_MOTION_CONTROL|QUADROTOR_PID_MOTION_CONTROL||[Pestana et al., 2014]|
-| DF_MOTION_CONTROL|QUADROTOR_DF_MOTION_CONTROL|| |
+| QUADROTOR_DF_MOTION_CONTROL|QUADROTOR_DF_MOTION_CONTROL|| |
 | THRUST_CONTROL|QUADROTOR_PID_THRUST_CONTROL|| |
 | GENERATE_PATH|GENERATE_PATH_WITH_OCCUPANCY_GRID||[Marder-Eppstein et al. 2010] [Navigation stack](https://github.com/ros-planning/navigation)|
 | CLEAR_OCCUPANCY_GRID|CLEAR_OCCUPANCY_GRID|| |
