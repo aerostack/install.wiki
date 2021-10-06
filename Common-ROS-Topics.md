@@ -105,7 +105,7 @@ These messages are motion values to be considered as goals by quadrotor controll
 
 | Service Name      |  ROS service type     | Description   |
 | :----------- | :------------- | :-------------------- |
-|set_control_mode|[aerostack_msgs/SetControlMode](https://bitbucket.org/visionaerialrobotics/aerostack_msgs/src/17f8faae6e94bbc12597de44ee97cd274ddebc12/srv/SetControlMode.srv)|Sets control mode of the PID controller.|
+| set_control_mode | [aerostack_msgs/SetControlMode](https://github.com/aerostack/aerostack_msgs/blob/v5-libeccio/srv/SetControlMode.srv) | Sets control mode of the PID controller. |
 
 
 ## Actuator Commands
@@ -120,7 +120,7 @@ Actuator commands are messages that are accepted by the actuators of the robotic
 |actuator_command/pose|[geometry_msgs/PoseStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PoseStamped.html)| Actuator command for the multirotor specifying x, y, z, roll, pitch and yaw.|
 |actuator_command/speed|[geometry_msgs/TwistStamped.msg](http://docs.ros.org/api/geometry_msgs/html/msg/TwistStamped.html)|Actuator command for the multirotor specifying dx, dy, dz, roll rate, pitch rate and yaw rate.|
 |actuator_command/gimbal_speed|[geometry_msgs/TwistStamped.msg](http://docs.ros.org/api/geometry_msgs/html/msg/TwistStamped.html)|Actuator command for the camera gimbal.|
-|actuator_command/flight_action|[aerostack_msgs/FlightActionCommand.msg](https://bitbucket.org/visionaerialrobotics/aerostack_msgs/src/7c07e4317e20a1142226d513336a06a2ff585629/msg/FlightActionCommand.msg)|Flight command specifying a qualitative action of the robot (take off, hover or land). This command can be interpreted by some aerial platforms (e.g. Parrot drones) but it is ignored by others. |
+| actuator_command/flight_action | [aerostack_msgs/FlightActionCommand.msg](https://github.com/aerostack/aerostack_msgs/blob/v5-libeccio/msg/FlightActionCommand.msg) | Flight command specifying a qualitative action of the robot (take off, hover or land). This command can be interpreted by some aerial platforms (e.g. Parrot drones) but it is ignored by others. |
 |actuator_command/odometry_actuation|[aerostack_msgs/OdometryActuation.msg]|Actuation command specifying an action on the odometry (e.g., reset or stop).|
 
 
