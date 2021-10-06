@@ -79,7 +79,7 @@ These values correspond to characteristics of the environment and its elements a
 |environment/social_communication_channel|[aerostack_msgs/SocialCommunicationStatement.msg](https://bitbucket.org/visionaerialrobotics/aerostack_msgs/src/17f8faae6e94bbc12597de44ee97cd274ddebc12/msg/SocialCommunicationStatement.msg)| Communication channel with all messages sent between different robots.|
 |environment/shared_robot_positions_channel|[aerostack_msgs/SharedRobotPosition.msg](https://bitbucket.org/visionaerialrobotics/aerostack_msgs/src/7c07e4317e20a1142226d513336a06a2ff585629/msg/SharedRobotPosition.msg)| Communication channel with positions (x,y,z) shared by multiple robots.|
 |environment/message_from_robot|[aerostack_msgs/SocialCommunicationStatement.msg](https://bitbucket.org/visionaerialrobotics/aerostack_msgs/src/17f8faae6e94bbc12597de44ee97cd274ddebc12/msg/SocialCommunicationStatement.msg)| Message sent from another robot to the own robot.|
-|environment/dynamic_obstacles|aerostack_msgs/DynamicObstacles.msg|Dynamic obstacles in the environment.|
+| environment/dynamic_obstacles | [aerostack_msgs/DynamicObstacles.msg](https://github.com/aerostack/aerostack_msgs/blob/v5-libeccio/msg/DynamicObstacles.msg) | Dynamic obstacles in the environment. |
 
 ## Motion References
 
