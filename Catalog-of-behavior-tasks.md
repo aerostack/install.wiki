@@ -133,7 +133,7 @@ NOTE: The previous parameter is available when the DF controller is used.
 | Parameters    |   Format  |  Example |  
 | :-----------| :---------| :--------|
 | path: |sequence of 3D points (x,y,z) in meters| path: [ [1.1,1.1,0.7], [2.2,2.2,0.7], [3.3,3.3,2.5] ]|
-| yaw-mode: |allowed values {constant, path_facing} | yaw-mode: constant|
+| yaw_mode: |allowed values {constant, path_facing} | yaw_mode: constant|
 | speed: |number (m/s) | speed: 0.5|
 
 
