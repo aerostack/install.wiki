@@ -124,7 +124,7 @@ NOTE: The previous parameter is available when the DF controller is used.
 
 ## `SEND_PATH`
 
-**Description:** This behavior notifies the path to be followed by a behavior FOLLOW_PATH that operates concurrently (version 2). When the parameter yaw has the value path_facing, the drone changes its yaw angle in order to face the next point (this is the value by default). If the parameter yaw is constant, the same yaw angle is maintained during the trajectory.
+**Description:** This behavior notifies the path to be followed by a task FOLLOW_PATH (version 2). The notification is done by using ROS topics. When the parameter yaw has the value path_facing, the drone changes its yaw angle in order to face the next point (this is the value by default). If the parameter yaw is constant, the same yaw angle is maintained during the trajectory.
 
 **Type:** Goal-based. 	
 
