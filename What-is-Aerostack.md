@@ -80,7 +80,7 @@ The following list includes Aerostack contributors:
 
 System administrator:
 
-- Pablo Santamaría
+- Miguel Fernandez 
 
 Research professors:
 
@@ -91,7 +91,6 @@ Research professors:
 
 Research assistants:
 
-- Miguel Fernández
 - Javier Rodríguez-Vazquez
 - Javier Melero
 
@@ -102,6 +101,7 @@ System administrators (past)
 - Alberto Camporredondo 
 - Abraham Carrera 
 - Alberto Rodelgo 
+- Pablo Santamaría
 
 Research assistants (past):
 
