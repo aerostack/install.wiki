@@ -24,3 +24,4 @@ Here you can find several Aerostack applications using Gazebo simulator and simu
 | basic_mission_pixhawk_gazebo| [Basic mission with Gazebo simulator](https://github.com/aerostack/basic_mission_pixhawk_gazebo)|
 | airplane_inspection_gazebo| [Airplane inspection with Gazebo simulator](https://github.com/aerostack/airplane_inspection_gazebo)|
 | bridge_inspection_gazebo| [Bridge inspection with Gazebo simulator](https://github.com/aerostack/airplane_inspection_gazebo)|
+| rooms_exploration_gazebo| [Rooms Exploration with Gazebo simulator](https://github.com/aerostack/rooms_exploration_gazebo/tree/devel)|
