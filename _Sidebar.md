@@ -20,7 +20,7 @@
 
 **Tutorials** 
 * [[Example Applications]]
-* [[Program New Behaviors]]
+* [[Programming New Behaviors]]
 
 **International competitions**
 * [[3rd place at MBZIRC 2020]]
