@@ -14,9 +14,9 @@ The first step involved is creating the ROS package where the behavior will resi
 
 The consensus when developing Aerostack behaviors is to group several of them inside one ROS package instead of creating one package for each behavior. Said package should be named around a common trait of all the constituent behaviors. The name given here is the same as the package shipped with the framework: `quadrotor_motion_with_df_control`. The [`quadrotor_motion_with_df_control`](https://github.com/aerostack/quadrotor_motion_with_df_control/tree/v5-libeccio/package) package contains behaviors oriented to control the movement quadrotor of the drone, that being its common trait.
 
-The dependencies of a package are usually unkown until the actual programming is started and they are commonly added on demand. That said, there are some dependencies that are inherent to behavior programming, those being [`roscpp`]() and [`behavior_execution_manager`](https://github.com/cvar-upm/behaviorlib/tree/v5-libeccio/behavior_execution_manager). These are safe to be included on package creation.
+The dependencies of a package are usually unkown until the actual programming is started and they are commonly added on demand. That said, there are some dependencies that are inherent to behavior programming, those being [`roscpp`](http://wiki.ros.org/roscpp) and [`behavior_execution_manager`](https://github.com/cvar-upm/behaviorlib/tree/v5-libeccio/behavior_execution_manager). These are safe to be included on package creation.
 
-Once the package is created the next step is creating the file which will hold the behavior code and proceed with the actual programming. Metada files are usually changed after the behavior entirely programmed. Aerostack follows a custom style guide for project layout. This custom layout is based on the ROS standard one. The convention is to divide the code into two directories inside `src`: the `include` directory, which contains all the behavior headers, and the `source` directory, where the implementation for each behavior resides. The user is encouraged to check the Aerostack implementation of the [`quadrotor_motion_with_df_control`](https://github.com/aerostack/quadrotor_motion_with_df_control/tree/v5-libeccio/package) as an example. The way to proceed then is to create the header and the implementation files inside their respective directores:
+Once the package is created the next step is creating the file which will hold the behavior code and proceed with the actual programming. Metada files are usually changed after the behavior has been entirely programmed. Aerostack follows a custom style guide for project layout. This custom layout is based on the ROS standard one. The convention is to divide the code into two directories inside `src`: the `include` directory, which contains all the behavior headers, and the `source` directory, where the implementation for each behavior resides. The user is encouraged to check the Aerostack implementation of the [`quadrotor_motion_with_df_control`](https://github.com/aerostack/quadrotor_motion_with_df_control/tree/v5-libeccio/package) as an example. The way to proceed then is to create the header and the implementation files inside their respective directores:
 
 `$ cd src`²
 
@@ -78,7 +78,7 @@ It is common to start editing the header. Any editor able to edit plain text wil
 // with the Aerostack codebase.
 class BehaviorFollowPathWithDF : public BehaviorExecutionManager {
 // The constructos group holds the class constructors and behavior-independent
-// pblic methods declarations.
+// public methods declarations.
 // In this case only the constructor is needed, but if any other public
 // method was required it would be present here.
 public:
@@ -86,11 +86,11 @@ public:
 
 // Private variables and methods are found here in the members group.
 // At the same time the variables present are usually further divided into
-// smaller subgrups. These usually go by: names of all the used topics,
+// smaller subgroups. These usually go by: names of all the used topics,
 // subscribers, publishers and miscellaneous.
 private:
   // The topic names subsection contains `std::string` instances for
-  // each of the topics the behavior will make use of (either byt subscribing
+  // each of the topics the behavior will make use of (either by subscribing
   // or publishing).
   // Note the naming pattern: <Topic>_str.
   std::string flight_action_str;
@@ -130,7 +130,7 @@ private:
 
 // Finally, the callbacks group contains (not accidentally) all the callbacks
 // that will be registered for each subscriber. The recommended naming is
-// <Topic>Callback
+// <Topic>Callback.
 public:
   void flightStateCallback(const aerostack_msgs::FlightState &msg);
   void pathBlockedByObstacleCallback(const std_msgs::Bool &msg);
@@ -140,7 +140,7 @@ public:
 #endif
 ```
 
-After editing the header, it typical to proceed with the behavior implementation:
+After editing the header, it is typical to proceed with the behavior implementation:
 
 ```cpp
 // A behavior implentation is structured in the follwing way:
@@ -174,7 +174,7 @@ BehaviorFollowPathWithDF::BehaviorFollowPathWithDF() {
 // The configure method of an Aerostack behavior its usually limited to reading
 // the graph names chosen by the user for each of its used topics.
 // The choosen names are read from the parameter server, expecting all names to
-// be strings. Behavior should get names from the parameters obtained by
+// be strings. Behaviors should get names from the parameters obtained by
 // contatenating the [standard Aerostack topic](https://github.com/aerostack/install/wiki/Common-ROS-Topics)
 // with '_topic', leaving as the default value the complete name.
 // For instance, for the `sensor_measurement/camera` from the
@@ -182,7 +182,7 @@ BehaviorFollowPathWithDF::BehaviorFollowPathWithDF() {
 // section, the behavior would read from the parameter server the parameter
 // `~camera_topic`, defaulting to `sensor_measurement/camera` if the parameter
 // could not be found.
-// The reader should note that not actual subscription or advertisement of any
+// The reader should note that no actual subscription or advertisement of any
 // topic is happening in the function, trhy will happen later on. All names
 // inside the topic names subgroup should be set after configuration.
 void BehaviorFollowPathWithDF::onConfigure(){
@@ -204,7 +204,7 @@ void BehaviorFollowPathWithDF::onActivate(){
 
   // Each subscription should use the correspoding callback as declared in the
   // header. All the subscriptions should be online at this point, with the
-  // expection of ones dependent on some internal state, which should be
+  // expectation of ones dependent on some internal state, which should be
   // registered once such state is reached.
   path_blocked_by_obstacle_sub = node_handle.subscribe(namespace_ + path_blocked_by_obstacle_str, 1, &BehaviorFollowPathWithDF::pathBlockedByObstacleCallback, this);
 
@@ -289,7 +289,7 @@ void BehaviorFollowPathWithDF::onDeactivate(){
   flight_action_pub.shutdown();
 }
 
-// ACallbacks usually interpret the data received from their topic and
+// Callbacks usually interpret the data received from their topic and
 // update internal state acordingly or publish to advertised topics.
 void BehaviorFollowPathWithDF::pathBlockedByObstacleCallback(const std_msgs::Bool &msg){
   path_blocked = msg.data;
@@ -318,7 +318,7 @@ void BehaviorFollowPathWithDF::trajectoryCallback(const trajectory_msgs::JointTr
 }
 ```
 
-Once the behavior is fully implemented compilation is required. Metafiles must be changed for a correct execution of Catkin. First, the package manifest must be updated contain all the package information and its dependencies:
+Once the behavior is fully implemented compilation is required. Metafiles must be changed for a correct execution of Catkin. First, the package manifest must be updated to contain all the package information and its dependencies:
 
 ```xml
 <?xml version="1.0"?>
@@ -373,7 +373,7 @@ add_definitions(-std=c++11)
 
 # The structure followed by Aerostack for writting CMake files consists
 # of first declaring variables with the location of include and source
-# directories, followed by the declaration of anohter variable containing
+# directories, followed by the declaration of another variable containing
 # all include and source files. After that catkin packages are searched
 # and the Catkin package declaration is found. Finally, a target is created
 # for each behavior inside the package.
@@ -483,7 +483,7 @@ The name given to the lauch file is the same as the package apending the `.launc
   <!-- All the declarations inside thse subsections are placed inside a ROS -->
   <!-- namespace created by concatenating the behavior namespace and behavior system. -->
   <group ns="$(arg namespace)/$(arg behavior_system)">
-    <!-- The parameter subsection sets all parameter used by the behavior in the -->
+    <!-- The parameter subsection sets all parameters used by the behavior in the -->
     <!-- parameter server. Note that the default values used are the ones declared -->
     <!-- in the aarguments sections. This is made so configuration can be changed -->
     <!-- from the command line. -->
@@ -506,7 +506,7 @@ The name given to the lauch file is the same as the package apending the `.launc
 
 After that last step the behaviors can be launched:
 
-`$ roslaunch quadrotor_motion_with_df_control behavior_follow_path_with_df`
+`$ roslaunch quadrotor_motion_with_df_control behavior_follow_path_with_df.launch`
 
 Finally, when the time arrive they can be activated invoking their activation services.
 
