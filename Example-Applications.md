@@ -14,7 +14,7 @@ Here you can find an Aerostack application using the aerial platform F330 and Pi
 
 # Applications using Gazebo simulator
 
-Here you can find several Aerostack applications using Gazebo simulator and simulated aerial platform Iris. On the one hand, there are basic applications that illustrate how to use Aerostack with Gazebo (e.g., a basic mission written in Python). On the other hand, there are other more complex missions using for example behavior trees, or multiple drones.
+Here you can find several Aerostack applications using Gazebo simulator and the simulated aerial platform Iris. 
 
 [[Files/Iris.png]]
 
