@@ -80,7 +80,7 @@ The following list includes Aerostack contributors:
 
 System administrator:
 
-- Miguel Fernandez 
+- Miguel Fernández-Cortizas
 
 Research professors:
 
