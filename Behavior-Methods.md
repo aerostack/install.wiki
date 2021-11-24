@@ -2,7 +2,7 @@ This catalog shows the available behavior methods provided by Aerostack. Behavio
 
 You can consult the following link to know how to add your own behaviors:
 
-- [[Program new behaviors]]
+- [[Programming new behaviors]]
 
 ## Behavior methods
 
